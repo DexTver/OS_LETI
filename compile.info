@@ -1,0 +1,2 @@
+g++ reader.cpp -o reader.exe -lwinmm
+g++ writer.cpp -o writer.exe -lwinmm
