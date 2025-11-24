@@ -1,0 +1,1 @@
+g++ -fopenmp -o pi_linux pi_linux.cpp
